@@ -19,6 +19,7 @@ Paste any URL and get a real-browser website audit across **performance, SEO, ac
 - Headless Chrome loads desktop + mobile, **Lighthouse** measures performance, **axe-core** runs WCAG checks, deterministic checks inspect HTML/headers/DOM/console, and an LLM analyst adds a prioritised fix plan.
 - Next.js 15 App Router, TypeScript, custom design system, 399 automated tests, MIT licensed.
 - Runs locally as one long-running Node app (not serverless — headless Chrome + Lighthouse + filesystem store).
+- **Links:** [Static showcase](https://storelens-ai-showcase.vercel.app) (read-only snapshot — live scans disabled there) · [89-second demo](https://storelens-ai-showcase.vercel.app/storelens-demo.mp4) · [Sample report](https://storelens-ai-showcase.vercel.app/sample) · [Case study](https://github.com/Bar4aMLG/storelens-ai/blob/main/docs/CASE_STUDY.md)
 
 ### [AI Clipping Pipeline](https://github.com/Bar4aMLG/ai-clipping-pipeline)
 Long stream link → best moments → ready-to-post **9:16 clips**.
